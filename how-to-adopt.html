@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to Adopt | Whisker & Wag</title><meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<main id="main" data-page="how">
+<div class="page-hero"><div class="wrap"><p class="eyebrow">The process</p><h1>How to Adopt</h1><p class="lead">Most adoptions take about a week from first enquiry to going home.</p></div></div>
+<section class="section"><div class="wrap grid g2" style="gap:2.5rem">
+  <div><h2>Five steps</h2>
+    <ol class="timeline">
+      <li><h3>Inquire</h3><p>Pick a pet on the Adopt page or visit us during opening hours.</p></li>
+      <li><h3>Application</h3><p>Fill in the form below. It takes about five minutes.</p></li>
+      <li><h3>Meet and greet</h3><p>Spend time with the pet. Dog adopters bring any current dogs to meet them.</p></li>
+      <li><h3>Home check</h3><p>A volunteer visits, or you share photos of your home, to confirm it is safe.</p></li>
+      <li><h3>Finalize</h3><p>Sign the agreement, pay the fee and take your pet home.</p></li></ol></div>
+  <div><h2>Fees and what's included</h2>
+    <div class="table-scroll"><table class="fees"><thead><tr><th>Pet</th><th>Fee (₹)</th></tr></thead><tbody>
+      <tr><td>Puppy (under 1 year)</td><td>3,500</td></tr><tr><td>Adult dog</td><td>2,500</td></tr><tr><td>Kitten or cat</td><td>2,000</td></tr><tr><td>Rabbit or guinea pig</td><td>1,200</td></tr><tr><td>Bird</td><td>1,500</td></tr></tbody></table></div>
+    <p style="margin-top:1rem" class="meta">Every fee includes vaccinations, deworming, microchip or ID tag, neutering where age allows, and a starter kit.</p>
+    <h3 style="margin-top:1.8rem">Requirements</h3>
+    <ul class="check"><li>✔ Age 18 or older with valid photo ID</li><li>✔ Landlord permission if you rent</li><li>✔ Agreement to return the pet to us if you can't keep it</li></ul></div>
+</div></section>
+
+<section class="section alt"><div class="wrap grid g2" style="gap:2.5rem">
+  <div><h2>New owner checklist</h2><p class="meta">Tick off what you have ready. Your ticks stay on this page only.</p>
+    <ul class="check" id="checklist">
+      <li><input type="checkbox" id="k1"><label for="k1" style="font-weight:400">Food and water bowls</label></li>
+      <li><input type="checkbox" id="k2"><label for="k2" style="font-weight:400">Bed or crate in a quiet corner</label></li>
+      <li><input type="checkbox" id="k3"><label for="k3" style="font-weight:400">Collar, tag, leash or carrier</label></li>
+      <li><input type="checkbox" id="k4"><label for="k4" style="font-weight:400">Toys and scratching or chew items</label></li>
+      <li><input type="checkbox" id="k5"><label for="k5" style="font-weight:400">A local vet booked for the first week</label></li>
+      <li><input type="checkbox" id="k6"><label for="k6" style="font-weight:400">Pet-proofed home: loose wires, balcony nets, toxic plants</label></li></ul></div>
+  <div><h2>Questions</h2>
+    <details><summary>Can I adopt if I rent?</summary><p>Yes. We ask for a written note from your landlord.</p></details>
+    <details><summary>What if it doesn't work out?</summary><p>You can return the pet to us at any time. We never want an adopted pet to end up on the street.</p></details>
+    <details><summary>Can I adopt more than one pet?</summary><p>Yes. Bonded pairs, like our guinea pigs and rabbits, are often adopted together.</p></details>
+    <details><summary>Are pets health checked?</summary><p>Every pet is examined by our vet and comes with a health record.</p></details>
+    <details><summary>Can I visit before applying?</summary><p>Of course. Walk in during opening hours, no booking needed.</p></details></div>
+</div></section>
+
+<section class="section" id="apply"><div class="wrap" style="max-width:820px">
+  <h2>Adoption application</h2><p class="meta">Fields marked * are required.</p>
+  <form class="form" id="apply-form" novalidate>
+    <div class="field"><label for="a-name">Full name *</label><input id="a-name" autocomplete="name"><span class="err"></span></div>
+    <div class="field"><label for="a-email">Email *</label><input id="a-email" type="email" autocomplete="email"><span class="err"></span></div>
+    <div class="field"><label for="a-phone">Phone *</label><input id="a-phone" type="tel" autocomplete="tel"><span class="err"></span></div>
+    <div class="field"><label for="a-housing">Housing type *</label><select id="a-housing"><option value="">Select</option><option>Apartment</option><option>House with yard</option><option>House without yard</option><option>Rented home</option></select><span class="err"></span></div>
+    <div class="field full"><label for="a-address">Address *</label><input id="a-address" autocomplete="street-address"><span class="err"></span></div>
+    <div class="field"><label for="a-pet">Pet you are interested in *</label><select id="a-pet"></select><span class="err"></span></div>
+    <div class="field"><label for="a-others">Other pets at home</label><input id="a-others" placeholder="e.g. one dog, 5 years old"><span class="err"></span></div>
+    <div class="field full"><label for="a-exp">Experience with pets</label><textarea id="a-exp" rows="3"></textarea></div>
+    <div class="full"><button class="btn btn-accent" type="submit">Submit application</button></div>
+    <p class="success" role="status" hidden></p>
+  </form></div></section></main>
+<script src="app.js"></script></body></html>

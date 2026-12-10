@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adopt a Pet | Whisker & Wag</title><meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<main id="main" data-page="adopt">
+<div class="page-hero"><div class="wrap"><p class="eyebrow">Browse pets</p><h1>Adopt a Pet</h1><p class="lead">Search by name or personality, or narrow down with the filters.</p></div></div>
+<section class="section"><div class="wrap">
+  <form class="toolbar" onsubmit="return false" aria-label="Pet filters">
+    <div class="field wide"><label for="q">Search</label><input id="q" type="search" placeholder="Name, breed or trait, e.g. beagle"></div>
+    <div class="field"><label for="f-species">Species</label><select id="f-species"><option value="">All</option><option value="dog">Dog</option><option value="cat">Cat</option><option value="rabbit">Rabbit</option><option value="other">Other</option></select></div>
+    <div class="field"><label for="f-age">Age</label><select id="f-age"><option value="">Any</option><option value="baby">Under 1 year</option><option value="young">1 to 3 years</option><option value="adult">4 to 7 years</option><option value="senior">8+ years</option></select></div>
+    <div class="field"><label for="f-size">Size</label><select id="f-size"><option value="">Any</option><option>Small</option><option>Medium</option><option>Large</option></select></div>
+    <div class="field"><label for="f-gender">Gender</label><select id="f-gender"><option value="">Any</option><option>Female</option><option>Male</option></select></div>
+    <div class="field"><label for="f-loc">Location</label><select id="f-loc"></select></div>
+    <div class="field"><label for="f-sort">Sort by</label><select id="f-sort"><option value="newest">Newest arrivals</option><option value="youngest">Youngest first</option><option value="oldest">Oldest first</option><option value="name">Name A to Z</option></select></div>
+    <div class="field" style="justify-content:flex-end"><button class="btn btn-ghost btn-sm" type="button" id="reset">Clear filters</button></div>
+  </form>
+  <div class="count-row"><span id="count" role="status"></span><span>♡ Tap the heart to save a pet</span></div>
+  <div class="grid g3" id="pet-grid"></div>
+</div></section></main>
+<script src="app.js"></script></body></html>

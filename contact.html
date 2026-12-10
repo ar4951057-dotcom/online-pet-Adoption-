@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Whisker & Wag</title><meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<main id="main" data-page="contact">
+<div class="page-hero"><div class="wrap"><p class="eyebrow">Say hello</p><h1>Contact</h1><p class="lead">Questions about a pet, volunteering or donating? Write to us.</p></div></div>
+<section class="section"><div class="wrap grid g2" style="gap:2.5rem">
+  <div><h2>Send a message</h2>
+    <form class="form" id="contact-form" novalidate>
+      <div class="field"><label for="c-name">Name *</label><input id="c-name" autocomplete="name"><span class="err"></span></div>
+      <div class="field"><label for="c-email">Email *</label><input id="c-email" type="email" autocomplete="email"><span class="err"></span></div>
+      <div class="field full"><label for="c-subject">Subject *</label><input id="c-subject"><span class="err"></span></div>
+      <div class="field full"><label for="c-msg">Message *</label><textarea id="c-msg" rows="5"></textarea><span class="err"></span></div>
+      <div class="full"><button class="btn btn-accent" type="submit">Send message</button></div>
+      <p class="success" role="status" hidden></p></form></div>
+  <div><h2>Visit the shelter</h2>
+    <p><b>Address</b><br>42, Garden Road, Indiranagar, Bengaluru 560038<br><b>Phone</b> <span class="copy">+91 80 5550 1234</span><br><b>Email</b> <span class="copy">hello@whiskerandwag.example</span></p>
+    <table class="hours" aria-label="Opening hours"><tbody><tr><td>Monday to Friday</td><td>10:00 to 18:00</td></tr><tr><td>Saturday</td><td>09:00 to 19:00</td></tr><tr><td>Sunday</td><td>10:00 to 16:00</td></tr></tbody></table>
+    <div class="map" style="margin-top:1.2rem" role="img" aria-label="Map placeholder"><div><b>📍 Map placeholder</b><br><span class="meta">Indiranagar, Bengaluru</span></div></div></div>
+</div></section>
+<section class="section alt" id="social"><div class="wrap grid g2" style="gap:1.5rem">
+  <div class="notice"><h3>Lost or found a pet?</h3><p>Call us on the number above and send a clear photo with the location. If an animal is injured, call us straight away, any hour, and keep it calm and warm until we arrive.</p></div>
+  <div><h3>Follow our rescues</h3><p>Instagram @whiskerandwag · Facebook /whiskerandwag · YouTube Whisker &amp; Wag Rescue</p></div>
+</div></section></main>
+<script src="app.js"></script></body></html>

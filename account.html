@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account | Whisker &amp; Wag</title><link rel="stylesheet" href="styles.css"></head><body>
+<main id="main" data-page="account">
+<section class="page-hero"><div class="wrap"><p class="eyebrow">Your account</p><h1>Welcome to Whisker &amp; Wag</h1><p class="lead">Create an account or sign in before submitting an adoption application.</p></div></section>
+<section class="section"><div class="wrap grid g2">
+<div><h2>Create account</h2><form class="form" id="register-form">
+<div class="field full"><label for="r-name">Full name</label><input id="r-name" required></div>
+<div class="field"><label for="r-email">Email</label><input id="r-email" type="email" required></div>
+<div class="field"><label for="r-phone">Phone</label><input id="r-phone" type="tel"></div>
+<div class="field full"><label for="r-password">Password (minimum 8 characters)</label><input id="r-password" type="password" minlength="8" required></div>
+<div class="full"><button class="btn btn-accent">Create account</button></div><p id="register-msg" class="success full" role="status"></p></form></div>
+<div><h2>Sign in</h2><form class="form" id="login-form">
+<div class="field full"><label for="l-email">Email</label><input id="l-email" type="email" required></div>
+<div class="field full"><label for="l-password">Password</label><input id="l-password" type="password" required></div>
+<div class="full"><button class="btn btn-primary">Sign in</button></div><p id="login-msg" class="success full" role="status"></p></form>
+<button class="btn btn-ghost" id="logout-btn" type="button">Sign out</button></div>
+</div></section></main>
+<script src="app.js"></script>
+<script>
+async function sendAuth(path, payload, target) {
+  const el=document.getElementById(target); el.textContent="Please wait…";
+  try { const r=await fetch("api/auth/"+path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+    const d=await r.json(); if(!r.ok) throw new Error(d.error||"Request failed");
+    el.textContent=d.message; } catch(e){el.textContent=e.message;}
+}
+document.getElementById("register-form").addEventListener("submit",e=>{e.preventDefault();sendAuth("register",{name:document.getElementById("r-name").value,email:document.getElementById("r-email").value,phone:document.getElementById("r-phone").value,password:document.getElementById("r-password").value},"register-msg");});
+document.getElementById("login-form").addEventListener("submit",e=>{e.preventDefault();sendAuth("login",{email:document.getElementById("l-email").value,password:document.getElementById("l-password").value},"login-msg");});
+document.getElementById("logout-btn").addEventListener("click",async()=>{const r=await fetch("api/auth/logout",{method:"DELETE"});const d=await r.json();document.getElementById("login-msg").textContent=d.message;});
+</script></body></html>
