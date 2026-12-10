@@ -1,0 +1,13 @@
+online-pet-adoption/
+├── pom.xml
+├── database/schema.sql
+├── src/main/java/in/whiskerwag/
+│   ├── model/       Person, User, Admin, Pet, AdoptionRequest
+│   ├── dao/         GenericDao, PetDao, UserDao, AdoptionDao
+│   ├── service/     AdoptionService, PasswordService, ValidationException
+│   ├── servlet/     ApiServlet, PetsServlet, AuthServlet, AdoptionServlet
+│   └── util/        Database
+└── src/main/webapp/
+    ├── index.html, about.html, adopt.html, how-to-adopt.html, contact.html
+    ├── account.html, styles.css, app.js
+    └── WEB-INF/web.xml
